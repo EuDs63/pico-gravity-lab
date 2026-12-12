@@ -1,0 +1,10 @@
+build/
+*.apk
+*.idsig
+*.p12
+*.keystore
+.tools/
+*.exe
+*.o
+*.obj
+__pycache__/
